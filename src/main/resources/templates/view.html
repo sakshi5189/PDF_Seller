@@ -1,0 +1,1 @@
+<!doctype html><html><head><meta charset="UTF-8"><link rel="stylesheet" href="/style.css"><title>View PDF</title></head><body><main><h1 th:text="${p.title}"></h1><p>Private access link. Do not share it.</p><iframe class="pdf" th:src="@{/view-file/{t}(t=${token})}"></iframe></main></body></html>
